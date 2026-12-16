@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 - 2026-12-16
+
+- Update the repository, issue tracker, and installation guide links to point to `ateve-ai/ateve-agent-skills`.
+
 ## 0.1.6 - 2026-11-28
 
 - Document Fetch and Jev direct API requests and the Fetch plan allowance.
