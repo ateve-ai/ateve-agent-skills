@@ -1,6 +1,6 @@
 # Install the Ateve agent skill
 
-Use this guide when the user asks to install the Ateve skill. The official [@ateve/agent-skills package](https://github.com/ateve-inc/ateve-agent-skills) installs `ateve-search-api`, which teaches the agent to call the Ateve Search API using its shell or HTTP tool. It does not install an MCP server or run a background service.
+Use this guide when the user asks to install the Ateve skill. The official [@ateve/agent-skills package](https://github.com/ateve-ai/ateve-agent-skills) installs `ateve-search-api`, which teaches the agent to call the Ateve Search API using its shell or HTTP tool. It does not install an MCP server or run a background service.
 
 ## 1. Choose the agent and installation scope
 
